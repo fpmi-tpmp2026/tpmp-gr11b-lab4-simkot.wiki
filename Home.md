@@ -9,4 +9,4 @@
 * [Спецификация проекта](Project-Specification)
 * [Схема базы данных](Database-Schema)
 * [Репозиторий проекта](Project-Repository)
-* [Постановка задачи](Project-Repository)
+* [Постановка задачи](Project-Postanovka)
